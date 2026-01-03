@@ -1,0 +1,287 @@
+[2026-01-01 13:20:42] ALERT: Voltage Sag | Voltage=201.83V | Current=6.85A | Confidence=82.78%
+[2026-01-01 13:20:43] ALERT: Voltage Sag | Voltage=201.56V | Current=6.15A | Confidence=82.69%
+[2026-01-01 13:20:44] ALERT: Voltage Sag | Voltage=212.50V | Current=7.16A | Confidence=82.76%
+[2026-01-01 13:20:45] ALERT: Voltage Sag | Voltage=199.14V | Current=6.34A | Confidence=82.62%
+[2026-01-01 13:20:46] ALERT: Voltage Sag | Voltage=201.69V | Current=6.85A | Confidence=82.60%
+[2026-01-01 13:20:47] ALERT: Voltage Sag | Voltage=202.86V | Current=6.98A | Confidence=82.67%
+[2026-01-01 13:20:49] ALERT: Voltage Sag | Voltage=200.69V | Current=6.37A | Confidence=82.64%
+[2026-01-01 13:20:50] ALERT: Voltage Sag | Voltage=194.79V | Current=6.30A | Confidence=82.64%
+[2026-01-01 13:20:51] ALERT: Voltage Sag | Voltage=208.98V | Current=6.60A | Confidence=82.67%
+[2026-01-01 13:20:52] ALERT: Voltage Sag | Voltage=206.23V | Current=6.67A | Confidence=82.68%
+[2026-01-01 13:20:53] ALERT: Voltage Sag | Voltage=195.90V | Current=6.50A | Confidence=82.74%
+[2026-01-01 13:20:55] ALERT: Voltage Sag | Voltage=205.47V | Current=6.55A | Confidence=82.82%
+[2026-01-01 13:20:56] ALERT: Voltage Sag | Voltage=199.35V | Current=6.27A | Confidence=82.89%
+[2026-01-01 13:20:57] ALERT: Voltage Sag | Voltage=197.09V | Current=6.46A | Confidence=82.90%
+[2026-01-01 13:20:58] ALERT: Voltage Sag | Voltage=201.21V | Current=6.66A | Confidence=82.86%
+[2026-01-01 13:29:40] ALERT: Voltage Sag | Voltage=196.38V | Current=6.16A | Confidence=82.91%
+[2026-01-01 13:29:41] ALERT: Voltage Sag | Voltage=210.62V | Current=7.05A | Confidence=82.90%
+[2026-01-01 13:29:42] ALERT: Voltage Sag | Voltage=206.39V | Current=6.70A | Confidence=82.86%
+[2026-01-01 13:29:44] ALERT: Voltage Sag | Voltage=189.61V | Current=6.51A | Confidence=82.82%
+[2026-01-01 13:29:45] ALERT: Voltage Sag | Voltage=199.16V | Current=6.18A | Confidence=82.84%
+[2026-01-01 13:29:46] ALERT: Voltage Sag | Voltage=196.66V | Current=6.30A | Confidence=82.81%
+[2026-01-01 13:29:47] ALERT: Voltage Sag | Voltage=198.30V | Current=6.01A | Confidence=82.79%
+[2026-01-01 13:29:48] ALERT: Voltage Sag | Voltage=192.38V | Current=7.01A | Confidence=82.75%
+[2026-01-01 13:29:49] ALERT: Voltage Sag | Voltage=198.56V | Current=6.43A | Confidence=82.76%
+[2026-01-01 13:29:50] ALERT: Voltage Sag | Voltage=200.22V | Current=5.61A | Confidence=82.68%
+[2026-01-01 13:29:51] ALERT: Voltage Sag | Voltage=198.09V | Current=5.89A | Confidence=82.58%
+[2026-01-01 13:29:52] ALERT: Voltage Sag | Voltage=207.24V | Current=5.48A | Confidence=82.55%
+[2026-01-01 13:29:54] ALERT: Voltage Sag | Voltage=195.01V | Current=6.74A | Confidence=82.60%
+[2026-01-01 13:29:55] ALERT: Voltage Sag | Voltage=197.83V | Current=7.07A | Confidence=82.57%
+[2026-01-01 13:29:56] ALERT: Voltage Sag | Voltage=193.23V | Current=6.27A | Confidence=82.65%
+[2026-01-01 13:29:57] ALERT: Voltage Sag | Voltage=207.30V | Current=7.10A | Confidence=82.70%
+[2026-01-01 13:29:58] ALERT: Voltage Sag | Voltage=200.42V | Current=5.92A | Confidence=82.75%
+[2026-01-01 13:29:59] ALERT: Voltage Sag | Voltage=200.07V | Current=5.69A | Confidence=82.75%
+[2026-01-01 13:30:00] ALERT: Voltage Sag | Voltage=193.16V | Current=5.67A | Confidence=82.67%
+[2026-01-01 13:30:02] ALERT: Voltage Sag | Voltage=203.49V | Current=6.27A | Confidence=82.66%
+[2026-01-01 13:30:03] ALERT: Voltage Sag | Voltage=197.84V | Current=6.82A | Confidence=82.67%
+[2026-01-01 13:30:04] ALERT: Voltage Sag | Voltage=206.06V | Current=6.85A | Confidence=82.66%
+[2026-01-01 13:30:05] ALERT: Voltage Sag | Voltage=204.34V | Current=5.82A | Confidence=82.63%
+[2026-01-01 13:30:06] ALERT: Voltage Sag | Voltage=193.11V | Current=6.74A | Confidence=82.53%
+[2026-01-01 13:30:07] ALERT: Voltage Sag | Voltage=198.20V | Current=5.87A | Confidence=82.54%
+[2026-01-01 13:30:08] ALERT: Voltage Sag | Voltage=196.89V | Current=6.51A | Confidence=82.53%
+[2026-01-01 13:30:10] ALERT: Voltage Sag | Voltage=200.73V | Current=6.29A | Confidence=82.58%
+[2026-01-01 13:30:11] ALERT: Voltage Sag | Voltage=203.84V | Current=6.91A | Confidence=82.46%
+[2026-01-01 13:30:12] ALERT: Voltage Sag | Voltage=208.04V | Current=6.97A | Confidence=82.48%
+[2026-01-01 13:43:39] ALERT: Voltage Sag | Voltage=208.16V | Current=6.00A | Confidence=82.76%
+[2026-01-01 13:43:40] ALERT: Voltage Sag | Voltage=194.96V | Current=6.37A | Confidence=82.76%
+[2026-01-01 13:43:41] ALERT: Voltage Sag | Voltage=192.96V | Current=6.35A | Confidence=82.73%
+[2026-01-01 13:43:42] ALERT: Voltage Sag | Voltage=203.12V | Current=7.23A | Confidence=82.78%
+[2026-01-01 13:43:44] ALERT: Voltage Sag | Voltage=209.59V | Current=5.82A | Confidence=82.86%
+[2026-01-01 13:43:45] ALERT: Voltage Sag | Voltage=194.39V | Current=6.60A | Confidence=82.80%
+[2026-01-01 13:43:46] ALERT: Voltage Sag | Voltage=201.76V | Current=5.77A | Confidence=82.72%
+[2026-01-01 13:43:47] ALERT: Voltage Sag | Voltage=199.45V | Current=6.36A | Confidence=82.61%
+[2026-01-01 13:43:48] ALERT: Voltage Sag | Voltage=200.43V | Current=6.41A | Confidence=82.62%
+[2026-01-01 13:43:49] ALERT: Voltage Sag | Voltage=206.13V | Current=6.57A | Confidence=82.73%
+[2026-01-01 13:43:50] ALERT: Voltage Sag | Voltage=199.45V | Current=6.01A | Confidence=82.74%
+[2026-01-01 13:43:51] ALERT: Voltage Sag | Voltage=193.93V | Current=6.58A | Confidence=82.69%
+[2026-01-01 13:43:52] ALERT: Voltage Sag | Voltage=214.38V | Current=6.10A | Confidence=82.64%
+[2026-01-01 13:43:54] ALERT: Voltage Sag | Voltage=207.24V | Current=6.43A | Confidence=82.65%
+[2026-01-01 13:43:55] ALERT: Voltage Sag | Voltage=198.90V | Current=6.59A | Confidence=82.65%
+[2026-01-01 13:43:56] ALERT: Voltage Sag | Voltage=195.05V | Current=6.62A | Confidence=82.59%
+[2026-01-01 13:43:57] ALERT: Voltage Sag | Voltage=196.62V | Current=6.44A | Confidence=82.63%
+[2026-01-01 13:43:58] ALERT: Voltage Sag | Voltage=198.56V | Current=6.80A | Confidence=82.55%
+[2026-01-01 13:43:59] ALERT: Voltage Sag | Voltage=193.16V | Current=6.77A | Confidence=82.54%
+[2026-01-01 13:44:00] ALERT: Voltage Sag | Voltage=201.32V | Current=5.90A | Confidence=82.61%
+[2026-01-01 13:44:01] ALERT: Voltage Sag | Voltage=194.44V | Current=6.90A | Confidence=82.73%
+[2026-01-01 13:44:03] ALERT: Voltage Sag | Voltage=199.77V | Current=6.05A | Confidence=82.72%
+[2026-01-01 13:44:04] ALERT: Voltage Sag | Voltage=200.81V | Current=7.09A | Confidence=82.72%
+[2026-01-01 13:44:05] ALERT: Voltage Sag | Voltage=205.03V | Current=6.41A | Confidence=82.63%
+[2026-01-01 13:44:06] ALERT: Voltage Sag | Voltage=196.27V | Current=5.78A | Confidence=82.74%
+[2026-01-01 13:44:07] ALERT: Voltage Sag | Voltage=207.94V | Current=6.55A | Confidence=82.71%
+[2026-01-01 13:44:08] ALERT: Voltage Sag | Voltage=210.41V | Current=6.72A | Confidence=82.83%
+[2026-01-01 13:57:11] ALERT: Voltage Sag | Voltage=204.24V | Current=6.32A | Confidence=82.77%
+[2026-01-01 13:57:12] ALERT: Voltage Sag | Voltage=199.67V | Current=6.74A | Confidence=82.75%
+[2026-01-01 13:57:14] ALERT: Voltage Sag | Voltage=190.84V | Current=6.62A | Confidence=82.73%
+[2026-01-01 13:57:16] ALERT: Voltage Sag | Voltage=198.65V | Current=6.42A | Confidence=82.73%
+[2026-01-01 13:57:17] ALERT: Voltage Sag | Voltage=208.45V | Current=6.17A | Confidence=82.67%
+[2026-01-01 13:57:18] ALERT: Voltage Sag | Voltage=206.86V | Current=6.65A | Confidence=82.59%
+[2026-01-01 13:57:19] ALERT: Voltage Sag | Voltage=207.66V | Current=6.83A | Confidence=82.63%
+[2026-01-01 13:57:20] ALERT: Voltage Sag | Voltage=193.49V | Current=6.30A | Confidence=82.60%
+[2026-01-01 13:57:21] ALERT: Voltage Sag | Voltage=196.87V | Current=7.02A | Confidence=82.58%
+[2026-01-01 13:57:22] ALERT: Voltage Sag | Voltage=193.80V | Current=6.14A | Confidence=82.59%
+[2026-01-01 13:57:24] ALERT: Voltage Sag | Voltage=201.26V | Current=7.11A | Confidence=82.68%
+[2026-01-01 13:57:25] ALERT: Voltage Sag | Voltage=203.93V | Current=6.33A | Confidence=82.76%
+[2026-01-01 13:57:26] ALERT: Voltage Sag | Voltage=196.12V | Current=6.61A | Confidence=82.86%
+[2026-01-01 13:57:27] ALERT: Voltage Sag | Voltage=201.24V | Current=6.92A | Confidence=82.95%
+[2026-01-01 13:57:28] ALERT: Voltage Sag | Voltage=197.08V | Current=6.24A | Confidence=82.91%
+[2026-01-01 13:57:29] ALERT: Voltage Sag | Voltage=202.57V | Current=5.98A | Confidence=82.86%
+[2026-01-01 13:57:31] ALERT: Voltage Sag | Voltage=204.12V | Current=6.64A | Confidence=82.99%
+[2026-01-01 13:57:32] ALERT: Voltage Sag | Voltage=196.12V | Current=6.87A | Confidence=82.95%
+[2026-01-01 13:57:33] ALERT: Voltage Sag | Voltage=196.57V | Current=6.37A | Confidence=82.99%
+[2026-01-01 13:57:34] ALERT: Voltage Sag | Voltage=191.70V | Current=6.81A | Confidence=82.98%
+[2026-01-01 13:57:35] ALERT: Voltage Sag | Voltage=209.90V | Current=6.67A | Confidence=83.07%
+[2026-01-01 13:57:36] ALERT: Voltage Sag | Voltage=192.94V | Current=6.37A | Confidence=83.02%
+[2026-01-01 13:57:37] ALERT: Voltage Sag | Voltage=197.59V | Current=6.16A | Confidence=82.96%
+[2026-01-01 13:57:38] ALERT: Voltage Sag | Voltage=195.28V | Current=6.34A | Confidence=82.96%
+[2026-01-01 13:57:40] ALERT: Voltage Sag | Voltage=201.21V | Current=6.78A | Confidence=83.06%
+[2026-01-01 13:57:41] ALERT: Voltage Sag | Voltage=204.64V | Current=7.05A | Confidence=83.11%
+[2026-01-01 13:57:42] ALERT: Voltage Sag | Voltage=200.65V | Current=6.95A | Confidence=83.13%
+[2026-01-01 14:03:50] ALERT: Voltage Sag | Voltage=205.28V | Current=6.33A | Confidence=82.92%
+[2026-01-01 14:03:51] ALERT: Voltage Sag | Voltage=200.08V | Current=6.14A | Confidence=82.88%
+[2026-01-01 14:03:52] ALERT: Voltage Sag | Voltage=202.14V | Current=6.04A | Confidence=82.81%
+[2026-01-01 14:03:54] ALERT: Voltage Sag | Voltage=195.06V | Current=5.65A | Confidence=82.77%
+[2026-01-01 14:03:55] ALERT: Voltage Sag | Voltage=206.27V | Current=6.38A | Confidence=82.68%
+[2026-01-01 14:07:11] ALERT: Voltage Sag | Voltage=194.12V | Current=6.98A | Confidence=82.80%
+[2026-01-01 14:07:12] ALERT: Voltage Sag | Voltage=207.62V | Current=6.65A | Confidence=82.85%
+[2026-01-01 14:07:13] ALERT: Voltage Sag | Voltage=203.03V | Current=6.63A | Confidence=82.87%
+[2026-01-01 14:07:14] ALERT: Voltage Sag | Voltage=200.94V | Current=6.66A | Confidence=82.89%
+[2026-01-01 14:07:15] ALERT: Voltage Sag | Voltage=204.78V | Current=6.81A | Confidence=82.88%
+[2026-01-01 14:07:16] ALERT: Voltage Sag | Voltage=192.72V | Current=6.83A | Confidence=82.90%
+[2026-01-01 14:07:17] ALERT: Voltage Sag | Voltage=201.65V | Current=6.59A | Confidence=82.88%
+[2026-01-01 14:07:18] ALERT: Voltage Sag | Voltage=209.26V | Current=6.65A | Confidence=83.01%
+[2026-01-01 14:07:19] ALERT: Voltage Sag | Voltage=193.06V | Current=6.31A | Confidence=82.96%
+[2026-01-01 14:07:21] ALERT: Voltage Sag | Voltage=209.95V | Current=6.20A | Confidence=83.09%
+[2026-01-01 14:07:22] ALERT: Voltage Sag | Voltage=199.32V | Current=6.98A | Confidence=83.05%
+[2026-01-01 14:07:23] ALERT: Voltage Sag | Voltage=193.17V | Current=6.67A | Confidence=83.01%
+[2026-01-01 14:07:24] ALERT: Voltage Sag | Voltage=194.82V | Current=6.18A | Confidence=82.96%
+[2026-01-01 14:07:25] ALERT: Voltage Sag | Voltage=204.00V | Current=6.43A | Confidence=82.96%
+[2026-01-01 14:07:26] ALERT: Voltage Sag | Voltage=189.51V | Current=6.94A | Confidence=82.88%
+[2026-01-01 14:07:27] ALERT: Voltage Sag | Voltage=197.04V | Current=6.46A | Confidence=82.95%
+[2026-01-01 14:07:28] ALERT: Voltage Sag | Voltage=202.52V | Current=5.86A | Confidence=82.94%
+[2026-01-01 14:07:29] ALERT: Voltage Sag | Voltage=191.96V | Current=6.26A | Confidence=82.92%
+[2026-01-01 14:07:31] ALERT: Voltage Sag | Voltage=191.21V | Current=6.40A | Confidence=83.02%
+[2026-01-01 14:07:32] ALERT: Voltage Sag | Voltage=202.02V | Current=6.21A | Confidence=83.06%
+[2026-01-01 14:07:33] ALERT: Voltage Sag | Voltage=200.00V | Current=5.96A | Confidence=82.97%
+[2026-01-01 14:07:34] ALERT: Voltage Sag | Voltage=204.44V | Current=6.46A | Confidence=82.99%
+[2026-01-01 14:07:35] ALERT: Voltage Sag | Voltage=196.95V | Current=6.25A | Confidence=82.96%
+[2026-01-01 14:07:36] ALERT: Voltage Sag | Voltage=195.17V | Current=6.01A | Confidence=82.91%
+[2026-01-01 14:07:37] ALERT: Voltage Sag | Voltage=208.39V | Current=7.11A | Confidence=82.93%
+[2026-01-01 14:07:38] ALERT: Voltage Sag | Voltage=195.83V | Current=6.88A | Confidence=82.85%
+[2026-01-01 14:07:39] ALERT: Voltage Sag | Voltage=191.78V | Current=6.55A | Confidence=82.84%
+[2026-01-01 14:07:41] ALERT: Voltage Sag | Voltage=201.06V | Current=7.19A | Confidence=82.91%
+[2026-01-01 14:07:42] ALERT: Voltage Sag | Voltage=199.30V | Current=6.31A | Confidence=82.91%
+[2026-01-01 14:07:43] ALERT: Voltage Sag | Voltage=203.05V | Current=7.06A | Confidence=83.03%
+[2026-01-01 14:07:44] ALERT: Voltage Sag | Voltage=203.07V | Current=6.92A | Confidence=83.00%
+[2026-01-01 14:07:45] ALERT: Voltage Sag | Voltage=199.83V | Current=6.61A | Confidence=82.96%
+[2026-01-01 14:07:46] ALERT: Voltage Sag | Voltage=204.96V | Current=7.32A | Confidence=83.02%
+[2026-01-01 14:07:47] ALERT: Voltage Sag | Voltage=211.41V | Current=7.00A | Confidence=83.10%
+[2026-01-01 14:07:48] ALERT: Voltage Sag | Voltage=199.18V | Current=7.03A | Confidence=83.01%
+[2026-01-01 14:07:49] ALERT: Voltage Sag | Voltage=200.63V | Current=6.80A | Confidence=83.02%
+[2026-01-01 14:07:50] ALERT: Voltage Sag | Voltage=206.50V | Current=6.01A | Confidence=83.12%
+[2026-01-01 14:07:52] ALERT: Voltage Sag | Voltage=198.39V | Current=5.37A | Confidence=83.07%
+[2026-01-01 14:07:53] ALERT: Voltage Sag | Voltage=202.60V | Current=6.83A | Confidence=83.04%
+[2026-01-01 14:07:54] ALERT: Voltage Sag | Voltage=204.70V | Current=6.81A | Confidence=83.10%
+[2026-01-01 14:07:55] ALERT: Voltage Sag | Voltage=203.48V | Current=5.87A | Confidence=83.14%
+[2026-01-01 14:07:56] ALERT: Voltage Sag | Voltage=203.89V | Current=5.89A | Confidence=83.13%
+[2026-01-01 14:07:57] ALERT: Voltage Sag | Voltage=195.73V | Current=6.20A | Confidence=83.11%
+[2026-01-01 14:07:58] ALERT: Voltage Sag | Voltage=203.61V | Current=5.70A | Confidence=83.12%
+[2026-01-01 14:13:26] ALERT: Voltage Sag
+Voltage: 204.23 V
+Current: 6.67 A
+Confidence: 83.26%
+[2026-01-01 14:13:33] ALERT: Voltage Sag
+Voltage: 204.00 V
+Current: 5.90 A
+Confidence: 83.26%
+[2026-01-01 14:13:39] ALERT: Voltage Sag
+Voltage: 210.07 V
+Current: 6.23 A
+Confidence: 83.22%
+[2026-01-01 14:13:44] ALERT: Voltage Sag
+Voltage: 203.42 V
+Current: 6.45 A
+Confidence: 83.15%
+[2026-01-01 14:13:50] ALERT: Voltage Sag
+Voltage: 194.82 V
+Current: 6.42 A
+Confidence: 83.13%
+[2026-01-01 15:52:51] ALERT: Voltage Sag
+Voltage: 204.61 V
+Current: 6.74 A
+Confidence: 82.89%
+[2026-01-01 15:52:57] ALERT: Voltage Sag
+Voltage: 193.46 V
+Current: 7.22 A
+Confidence: 82.88%
+[2026-01-01 15:53:03] ALERT: Voltage Sag
+Voltage: 208.56 V
+Current: 6.57 A
+Confidence: 82.93%
+[2026-01-01 15:53:08] ALERT: Voltage Sag
+Voltage: 204.79 V
+Current: 6.40 A
+Confidence: 83.00%
+[2026-01-01 15:53:13] ALERT: Voltage Sag
+Voltage: 211.68 V
+Current: 6.52 A
+Confidence: 83.05%
+[2026-01-01 15:53:19] ALERT: Voltage Sag
+Voltage: 201.64 V
+Current: 6.09 A
+Confidence: 82.99%
+[2026-01-01 15:53:24] ALERT: Voltage Sag
+Voltage: 200.75 V
+Current: 6.44 A
+Confidence: 83.12%
+🚨 POWER QUALITY ALERT 🚨
+
+Condition : Voltage Sag
+Voltage   : 211.70 V
+Current   : 6.26 A
+Confidence: 82.95%
+Time      : 2026-01-01 16:38:48
+
+🚨 POWER QUALITY ALERT 🚨
+
+Condition : Voltage Sag
+Voltage   : 209.39 V
+Current   : 7.00 A
+Confidence: 83.03%
+Time      : 2026-01-01 16:39:01
+
+🚨 POWER QUALITY ALERT 🚨
+
+Condition : Voltage Sag
+Voltage   : 202.53 V
+Current   : 7.09 A
+Confidence: 83.02%
+Time      : 2026-01-01 16:39:09
+
+🚨 POWER QUALITY ALERT 🚨
+
+Condition : Voltage Sag
+Voltage   : 188.16 V
+Current   : 6.41 A
+Confidence: 82.91%
+Time      : 2026-01-01 16:39:18
+
+🚨 POWER QUALITY ALERT 🚨
+
+Condition : Voltage Sag
+Voltage   : 203.71 V
+Current   : 6.40 A
+Confidence: 82.89%
+Time      : 2026-01-01 16:39:26
+
+🚨 POWER QUALITY ALERT 🚨
+
+Condition : Voltage Sag
+Voltage   : 199.45 V
+Current   : 6.57 A
+Confidence: 82.99%
+Time      : 2026-01-01 16:39:34
+
+[2026-01-04 00:30:29] ALERT: Voltage Sag
+Voltage: 200.06 V
+Current: 5.93 A
+Confidence: 83.00%
+[2026-01-04 00:30:36] ALERT: Voltage Sag
+Voltage: 205.16 V
+Current: 7.06 A
+Confidence: 83.15%
+[2026-01-04 00:30:41] ALERT: Voltage Sag
+Voltage: 204.88 V
+Current: 6.78 A
+Confidence: 83.12%
+[2026-01-04 00:30:48] ALERT: Voltage Sag
+Voltage: 193.15 V
+Current: 6.14 A
+Confidence: 83.14%
+POWER QUALITY ALERT
+Condition : Voltage Swell
+Voltage   : 230.00 V
+Current   : 5.10 A
+Confidence: 48.13%
+Time      : 2026-01-04 00:50:43
+
+POWER QUALITY ALERT
+Condition : Voltage Sag
+Voltage   : 180.00 V
+Current   : 7.20 A
+Confidence: 50.60%
+Time      : 2026-01-04 00:56:57
+
+POWER QUALITY ALERT
+Condition : Voltage Sag
+Voltage   : 175.00 V
+Current   : 7.50 A
+Confidence: 53.72%
+Time      : 2026-01-04 00:57:02
+
+POWER QUALITY ALERT
+Condition : Voltage Sag
+Voltage   : 170.00 V
+Current   : 7.80 A
+Confidence: 56.16%
+Time      : 2026-01-04 00:57:07
+
